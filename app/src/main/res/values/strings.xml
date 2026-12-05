@@ -1549,4 +1549,29 @@
   <string name="scheduled_notification_gui_ready_title">Ready to run: %1$s</string>
   <string name="scheduled_action_run_now">Run now</string>
   <string name="scheduled_action_stop">Stop</string>
+  <string name="magpie_import_title">喜鹊</string>
+  <string name="magpie_import_settings_summary">登录后一键导入 Key 与模型</string>
+  <string name="magpie_import_account_title">账号</string>
+  <string name="magpie_import_signed_in">已登录喜鹊面板</string>
+  <string name="magpie_import_not_signed_in">未登录喜鹊面板</string>
+  <string name="magpie_import_login_button">登录喜鹊面板</string>
+  <string name="magpie_import_logout">退出登录</string>
+  <string name="magpie_import_login_hint">粘贴面板登录链接（含 ?k=）登录；链接在服务器上执行 docker logs magpie 可见，登录一次有效 400 天。</string>
+  <string name="magpie_import_login_link_label">面板登录链接</string>
+  <string name="magpie_import_load_login_link">加载登录链接</string>
+  <string name="magpie_import_close">关闭</string>
+  <string name="magpie_import_keys_title">网关 Key</string>
+  <string name="magpie_import_quotas_title">剩余额度</string>
+  <string name="magpie_import_refresh_quotas">刷新 Key 与余额</string>
+  <string name="magpie_import_refreshing">正在刷新…</string>
+  <string name="magpie_import_key_deleted">选中的 Key 已在后台删除</string>
+  <string name="magpie_import_models_title">模型</string>
+  <string name="magpie_import_panel_models">面板模型 %1$d 个，其中模型组 %2$d 个</string>
+  <string name="magpie_import_gateway_models">可选模型 %1$d 个</string>
+  <string name="magpie_import_select_key_first">请先选择一把 Key</string>
+  <string name="magpie_import_no_models">还没拉到模型</string>
+  <string name="magpie_import_loading">加载中…</string>
+  <string name="magpie_import_codearts_warning">该 Key 似乎只剩 CodeArts 模型，CodeArts 登录已过期，可能无法使用，请换一把 Key。</string>
+  <string name="magpie_import_import_button">一键导入到 Eta</string>
+  <string name="magpie_import_success">已导入喜鹊，%1$d 个模型</string>
 </resources>

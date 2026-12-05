@@ -473,6 +473,12 @@ private fun SettingsPageContent(
                     startAction = { SettingsIcon(Icons.Rounded.Cloud) },
                     onClick = { onNavigate(AppRoute.ModelProviders) },
                 )
+                ArrowPreference(
+                    title = stringResource(R.string.magpie_import_title),
+                    summary = stringResource(R.string.magpie_import_settings_summary),
+                    startAction = { SettingsIcon(Icons.Rounded.Cloud) },
+                    onClick = { onNavigate(AppRoute.MagpieImport) },
+                )
                 SwitchPref(
                     context = context,
                     prefs = agentPrefs,

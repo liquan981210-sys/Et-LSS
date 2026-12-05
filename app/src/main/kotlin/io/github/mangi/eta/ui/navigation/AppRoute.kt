@@ -112,6 +112,9 @@ sealed interface AppRoute : NavKey {
     data object ModelProviders : AppRoute
 
     @Serializable
+    data object MagpieImport : AppRoute
+
+    @Serializable
     data object CommunityCatalog : AppRoute
 
     @Serializable

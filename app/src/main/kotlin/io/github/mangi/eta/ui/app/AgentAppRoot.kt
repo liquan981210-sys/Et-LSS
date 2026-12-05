@@ -74,6 +74,7 @@ import io.github.mangi.eta.ui.screens.providers.CommunityCatalogProviderScreen
 import io.github.mangi.eta.ui.screens.providers.CommunityCatalogScreen
 import io.github.mangi.eta.ui.screens.providers.ModelProviderDetailScreen
 import io.github.mangi.eta.ui.screens.providers.ModelProviderListScreen
+import io.github.mangi.eta.ui.screens.magpie.MagpieImportScreen
 import io.github.mangi.eta.ui.screens.backup.DataBackupScreen
 import io.github.mangi.eta.ui.screens.browser.AgentBrowserActivity
 import io.github.mangi.eta.agent.browser.BrowserSessionRegistry
@@ -794,6 +795,12 @@ fun AgentAppRoot(
                     }
                     entry<AppRoute.ModelProviders>(swipeDismiss = activeSwipeDismiss) {
                         ModelProviderListScreen(
+                            onNavigate = { route -> pushRoute(route) },
+                            onBack = ::popRoute
+                        )
+                    }
+                    entry<AppRoute.MagpieImport>(swipeDismiss = activeSwipeDismiss) {
+                        MagpieImportScreen(
                             onNavigate = { route -> pushRoute(route) },
                             onBack = ::popRoute
                         )
